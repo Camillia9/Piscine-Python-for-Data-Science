@@ -29,7 +29,7 @@ def main():
 
         row1 = df[df["country"] == country1]
         row2 = df[df["country"] == country2]
-        if row1.empty or row2.empty:
+        if row1.empty:
             raise AssertionError(f"country not found: {country1}")
         if row2.empty:
             raise AssertionError(f"country not found: {country2}")
